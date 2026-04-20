@@ -186,7 +186,7 @@ Le fichier final est généré via :
 
 ```python
 submission.to_csv('resultats/submission.csv', index=False)
-
+````
 ## Licence
 
 Projet personel — libre d’utilisation pour l’apprentissage.
